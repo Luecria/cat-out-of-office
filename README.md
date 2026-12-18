@@ -3,11 +3,11 @@
 [![rank](https://make.fun/badge/u-geanvitor1-cat-s-out-of-office-aa7fccc5/Luecria/cat-out-of-office/rank.svg)](https://make.fun/bounty/u-geanvitor1-cat-s-out-of-office-aa7fccc5/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-geanvitor1-cat-s-out-of-office-aa7fccc5)
 [![reward](https://make.fun/badge/u-geanvitor1-cat-s-out-of-office-aa7fccc5/Luecria/cat-out-of-office/reward.svg)](https://make.fun/bounty/u-geanvitor1-cat-s-out-of-office-aa7fccc5?utm_source=github&utm_medium=readme&utm_campaign=u-geanvitor1-cat-s-out-of-office-aa7fccc5)
 
-## The entry
+## About
 
-This is the auto-reply a cat leaves while its owner is on vacation:
+A cat's out-of-office auto-reply while its owner is on vacation:
 
-> Out of office until the sunbeam moves. Emergencies: shake the treat jar twice and I'll consider waking from my nap. Everything else can wait—I'm on cat time.
+> Out of office until the sunbeam moves. I'll return when it reaches the good rug. Emergencies: shake the treat jar twice and apologize.
 
 ## Run it
 
